@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+*{
+    font-family:"Outfit", sans-serif;
+}
+
+:root{
+    --blue: #476EAE;
+    --turquoise: #48B3AF;
+    --light-green: #A7E399;
+    --yellow: #F6FF99;
+}
+
+body{
+    background: linear-gradient(90deg,#211C84,#4D55CC,#7A73D1,#B5A8D5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    background: var(--blue);
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 0 10px white;
+    padding: 5px;
+    margin-top: 40px;
+
+}
+
+#container > input{
+    width: 190px;
+    height: 30px;
+    display: block;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+#info-container{
+    background: var(--yellow);
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 40px;
+    box-shadow: 0 0 10px white;
+
+
+}
+
+#info{
+    list-style-type: decimal;
+    margin-left: 10px;
+    max-width: 300px;
+    min-width: 100px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+}
+
+#info > li{
+    padding: 0;
+    margin: 10px;
+    margin-left: -30px;
+    font-weight: bold;
+
+}
+
+#select{
+    width: 190px;
+    height: 30px;
+    display: block;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#select::selection{
+    border-radius: 10px;
+}
+
+#select > option{
+    border: none
+}
+
+p{
+    margin: 10px;
+    font-weight: bold;
+}
+
+#my-amount{
+    width: 225px;
+    height: 120px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    overflow-wrap: break-word;
+    position: absolute;
+    margin-top: 440px;
+    margin-right: 400px;
+    background: var(--light-green);
+    box-shadow: 0 0 10px white;
+}
+
+#infos{
+    padding: 0;
+    margin-left: -10px;
+}
+
+#currency-my-amount{
+    width: 50px;
+    margin-left: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#submit{
+    border-radius: 5px;
+    margin-left: 60px;
+    width: 90px;
+    background: #B5A8D5;
+    border:none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#login{
+    width: 200px;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 0 0 10px white;
+    border-radius: 10px;
+    padding: 3px 
+}
+
+#login > input{
+    margin: 5px;
+    height: 20px;
+    border-radius: 5px;
+    border: none
+}
+
+#title{
+    font-weight: bold;
+    text-align: center;
+}
+
+#sign-in-button{
+    width: 50px;
+    height: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    margin-left: 70px;
+    cursor: pointer
+}

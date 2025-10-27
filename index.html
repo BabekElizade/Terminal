@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Terminal</title>
+</head>
+<body>
+    <div id="container">
+        <p>Command:</p>
+        <input id="command" type="text" placeholder="Enter Command Number">
+        <p id="amount-text">Amount:</p>
+        <input id="amount-quantity" type="number" value="0" min="0">
+        <p>Currency:</p>
+        <select id="select">
+            <option value="0">Manat | ₼</option>
+            <option value="1">Dollar | $</option>
+            <option value="2">Euro | €</option>
+        </select>
+        <button id="submit" onclick="launchCommand()">Submit</button>
+    </div>
+    <div id="my-amount">
+        <p>My Amount:</p>
+        <p id="AMOUNT">-</p>
+        <select id="currency-my-amount">
+            <option value="0">₼</option>
+            <option value="1">$</option>
+            <option value="2">€</option>
+        </select>
+    </div>
+    <div id="info-container">
+        <ul id="info">
+            <p id="infos">Commands:</p>
+            <li>Income</li>
+            <li>Expenses</li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+    <div id="login">
+        <p id="title">LOGIN</p>
+        <input type="text" placeholder="Enter Your Username"><br>
+        <input type="password" placeholder="Enter Your Password">
+        <button id="sign-in-button">Sign In</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
